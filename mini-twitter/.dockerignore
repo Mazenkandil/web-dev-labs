@@ -1,0 +1,8 @@
+node_modules
+.env
+.env.*
+.git
+Dockerfile
+compose.yaml
+*.test.js
+npm-debug.log
